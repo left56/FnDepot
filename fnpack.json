@@ -1,0 +1,74 @@
+{
+  "schema_version": "2",
+  "source_info": {
+    "name": "个人 FnDepot 应用源",
+    "author": "个人维护",
+    "description": "本地项目的静态应用源。"
+  },
+  "apps": {
+    "netbird-fnos": {
+      "display_name": "NetBird",
+      "desc": "fnOS 的本地 NetBird 状态查看器。",
+      "platform": [
+        "x86",
+        "arm"
+      ],
+      "categories": [
+        "系统工具"
+      ],
+      "icon_url": "assets/netbird.png",
+      "readme_url": "netbird/README.md",
+      "maintainer": "left56",
+      "maintainer_url": "https://github.com/left56/netbird-fnos",
+      "run_as": "root",
+      "install_type": "",
+      "is_docker": false,
+      "releases": {
+        "0.3.3": {
+          "changelog": "修复 Profile 读取错误提示。",
+          "packages": {
+            "x86": {
+              "download_url": "packages/netbird-fnos-0.3.3-x86_64.fpk",
+              "sha256": "4de9ecd9f77f9f681dd750139267eaa66faca0632090a8d5ae075815beac04be",
+              "size": 22438540
+            },
+            "arm": {
+              "download_url": "packages/netbird-fnos-0.3.3-arm64.fpk",
+              "sha256": "779b8fc93f9889de26e0342c8ac0b7ec8c39cd9606a70d9b02641d99866da971",
+              "size": 20522346
+            }
+          }
+        }
+      }
+    },
+    "fnos-ui-demo": {
+      "display_name": "fnOS UI 组件演示",
+      "desc": "交互式展示 fnos-ui React 组件，使用模拟数据。",
+      "platform": [
+        "all"
+      ],
+      "categories": [
+        "编程开发"
+      ],
+      "icon_url": "assets/fnos-ui-demo.png",
+      "readme_url": "fnos-ui-demo/README.md",
+      "maintainer": "left56",
+      "maintainer_url": "https://github.com/left56",
+      "run_as": "package",
+      "install_type": "",
+      "is_docker": false,
+      "releases": {
+        "0.1.0": {
+          "changelog": "使用 CGI 提供静态组件演示。",
+          "packages": {
+            "all": {
+              "download_url": "packages/fnos-ui-demo-0.1.0-all.fpk",
+              "sha256": "5f1047d3b1bfd5b1f747ca14dce0e01fd69c7a10fc7d947333f876f541c0d331",
+              "size": 60961
+            }
+          }
+        }
+      }
+    }
+  }
+}

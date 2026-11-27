@@ -1,0 +1,14 @@
+appname=fnos-ui-demo
+version=0.1.0
+display_name=fnOS UI 组件演示
+desc=展示 fnos-ui React 组件及交互的示例应用。
+source=thirdparty
+platform=all
+maintainer=left56
+maintainer_url=https://github.com/left56
+ctl_stop=false
+desktop_uidir=ui
+desktop_applaunchname=fnos-ui-demo.main
+disable_authorization_path=true
+checkport=false
+changelog=静态 CGI 组件演示。
