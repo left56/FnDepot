@@ -21,4 +21,4 @@ npm run build
 cp -R demo-dist/. app/www/
 cp "$source_dir/LICENSE" app/www/LICENSE
 "$FNPACK" build --nosign
-cp fnos-ui-demo.fpk "$OUTPUT_DIR/fnos-ui-demo-0.1.0-all.fpk"
+cp left-fnui.fpk "$OUTPUT_DIR/left-fnui-0.1.1-all.fpk"

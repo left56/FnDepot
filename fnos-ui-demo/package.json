@@ -1,8 +1,8 @@
 {
-  "name": "fnos-ui",
-  "version": "0.1.0",
+  "name": "left-fnui",
+  "version": "0.1.1",
   "license": "MIT",
-  "description": "飞牛风格的 React 组件库",
+  "description": "Left FNUI：第三方飞牛风格 React 组件库，不是官方界面。",
   "type": "module",
   "files": [
     "dist",

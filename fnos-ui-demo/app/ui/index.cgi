@@ -1,18 +1,27 @@
 #!/bin/sh
-# Only serve regular files below this application's installed static directory.
-BASE_PATH=/var/apps/fnos-ui-demo/target/www
-prefix=/cgi/ThirdParty/fnos-ui-demo/index.cgi
-uri=${REQUEST_URI%%\?*}
+# Serve only regular files from this application's installed static directory.
+app_name=${TRIM_APPNAME:-left-fnui}
+base_dir=${TRIM_APPDEST:-/var/apps/$app_name/target}
+BASE_PATH=$base_dir/www
 
 error() {
   printf 'Status: %s\r\nContent-Type: text/plain; charset=utf-8\r\nX-Content-Type-Options: nosniff\r\n\r\n%s\n' "$1" "$2"
   exit 0
 }
 
-case "$uri" in
-  "$prefix"|"$prefix"/) path=index.html ;;
-  "$prefix"/*) path=${uri#"$prefix"/} ;;
-  *) error '400 Bad Request' 'Bad Request' ;;
+if [ -n "${PATH_INFO:-}" ]; then
+  raw=$PATH_INFO
+else
+  uri=${REQUEST_URI%%\?*}
+  case "$uri" in
+    *index.cgi*) raw=${uri#*index.cgi} ;;
+    *) raw=/ ;;
+  esac
+fi
+case "$raw" in
+  ''|/) path=index.html ;;
+  /*) path=${raw#/} ;;
+  *) path=$raw ;;
 esac
 # Reject encoded paths, backslashes, control characters and ambiguous separators.
 case "$path" in

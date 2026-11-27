@@ -1,4 +1,4 @@
-# 飞牛 UI
+# Left FNUI
 
 一个轻量的飞牛风格 React 组件库，附中文交互演示。适用于 React 18 及以上版本，提供 TypeScript 类型和独立样式文件。
 
@@ -23,8 +23,8 @@ npm run preview
 
 ```tsx
 import { useState } from 'react';
-import { Button, Card, Input, Switch } from 'fnos-ui';
-import 'fnos-ui/style.css';
+import { Button, Card, Input, Switch } from 'left-fnui';
+import 'left-fnui/style.css';
 
 export function DeviceSettings() {
   const [name, setName] = useState('我的飞牛');

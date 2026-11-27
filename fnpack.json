@@ -41,9 +41,9 @@
         }
       }
     },
-    "fnos-ui-demo": {
-      "display_name": "fnOS UI 组件演示",
-      "desc": "交互式展示 fnos-ui React 组件，使用模拟数据。",
+    "left-fnui": {
+      "display_name": "Left FNUI",
+      "desc": "第三方界面组件演示，不是飞牛官方界面。页面使用模拟数据。",
       "platform": [
         "all"
       ],
@@ -58,13 +58,13 @@
       "install_type": "",
       "is_docker": false,
       "releases": {
-        "0.1.0": {
-          "changelog": "使用 CGI 提供静态组件演示。",
+        "0.1.1": {
+          "changelog": "更名为 Left FNUI，并修正飞牛桌面中的页面资源地址。",
           "packages": {
             "all": {
-              "download_url": "packages/fnos-ui-demo-0.1.0-all.fpk",
-              "sha256": "5f1047d3b1bfd5b1f747ca14dce0e01fd69c7a10fc7d947333f876f541c0d331",
-              "size": 60961
+              "download_url": "packages/left-fnui-0.1.1-all.fpk",
+              "sha256": "e1bcc297c2575ee04d8bf8e70e7c7e95f9be43d06351d48cfb4702be8dcab9ec",
+              "size": 61330
             }
           }
         }
