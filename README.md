@@ -1,4 +1,4 @@
-# 个人 FnDepot 静态应用源
+# left56
 
 这是已发布的 FnDepot 外部源 V2。索引为 [fnpack.json](fnpack.json)，包含 `netbird-fnos` 0.3.3 的 x86、arm 安装包和 `fnos-ui-demo` 0.1.0 的通用包。另附 [fnos-ui 开发者组件库](developer/fnos-ui/README.md)。
 
