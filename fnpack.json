@@ -24,6 +24,21 @@
       "install_type": "",
       "is_docker": false,
       "releases": {
+        "0.3.4": {
+          "changelog": "更新界面，并同步 Left FNUI 组件库。",
+          "packages": {
+            "x86": {
+              "download_url": "packages/netbird-fnos-0.3.4-x86_64.fpk",
+              "sha256": "b7b35910729ea069ec21eb4a91d9386e5634fd984009d1364e065b425092f983",
+              "size": 22440918
+            },
+            "arm": {
+              "download_url": "packages/netbird-fnos-0.3.4-arm64.fpk",
+              "sha256": "683afa17c860d70f98115c96fc0ffba347344f825e9a1cb78a05d126231242d2",
+              "size": 20524316
+            }
+          }
+        },
         "0.3.3": {
           "changelog": "修复 Profile 读取错误提示。",
           "packages": {
@@ -50,7 +65,7 @@
       "categories": [
         "编程开发"
       ],
-      "icon_url": "assets/fnos-ui-demo.png",
+      "icon_url": "assets/left-fnui.png",
       "readme_url": "fnos-ui-demo/README.md",
       "maintainer": "left56",
       "maintainer_url": "https://github.com/left56",
@@ -65,6 +80,16 @@
               "download_url": "packages/left-fnui-0.1.1-all.fpk",
               "sha256": "e1bcc297c2575ee04d8bf8e70e7c7e95f9be43d06351d48cfb4702be8dcab9ec",
               "size": 61330
+            }
+          }
+        },
+        "0.1.2": {
+          "changelog": "补上圆角应用图标，桌面和应用中心可以显示。",
+          "packages": {
+            "all": {
+              "download_url": "packages/left-fnui-0.1.2-all.fpk",
+              "sha256": "a7b20311fb1841ad896bab81e9a94688759a5f4ef9e6e65fffa06f06599d9486",
+              "size": 62678
             }
           }
         }

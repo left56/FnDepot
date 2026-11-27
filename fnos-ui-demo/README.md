@@ -12,7 +12,7 @@
 FNPACK=/绝对路径/fnpack OUTPUT_DIR=/绝对路径/输出目录 ./build.sh
 ```
 
-脚本在临时目录执行 `npm ci`、TypeScript 类型检查、Vite 构建和 `fnpack build --nosign`，生成 `left-fnui-0.1.1-all.fpk`。它不修改原始组件库项目，也不需要 Go。脚本清理临时构建文件。重建后须重新计算 SHA256 和字节大小并更新上一级 `fnpack.json`；不同构建产生的包字节不一定相同。
+脚本在临时目录执行 `npm ci`、TypeScript 类型检查、Vite 构建和 `fnpack build --nosign`，生成 `left-fnui-0.1.2-all.fpk`。它不修改原始组件库项目，也不需要 Go。脚本清理临时构建文件。重建后须重新计算 SHA256 和字节大小并更新上一级 `fnpack.json`；不同构建产生的包字节不一定相同。
 
 **这是未签名的本地调试包。** fnpack 1.3.3 提醒 `--nosign` 仅用于本地调试，不应分发或发布。正式发布需按飞牛的证书要求签名，并重新验证安装包和索引。
 

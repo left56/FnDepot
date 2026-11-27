@@ -1,5 +1,5 @@
 appname=left-fnui
-version=0.1.1
+version=0.1.2
 display_name=Left FNUI
 desc=Left FNUI 组件演示。这是第三方界面组件，不是飞牛官方界面。
 source=thirdparty
@@ -11,4 +11,4 @@ desktop_uidir=ui
 desktop_applaunchname=left-fnui.main
 disable_authorization_path=true
 checkport=false
-changelog=更名为 Left FNUI，并修正飞牛桌面中的页面资源地址。
+changelog=补上圆角应用图标，桌面和应用中心可以显示。
