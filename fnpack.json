@@ -60,7 +60,8 @@
       "display_name": "Left FNUI",
       "desc": "第三方界面组件演示，不是飞牛官方界面。页面使用模拟数据。",
       "platform": [
-        "all"
+        "x86",
+        "arm"
       ],
       "categories": [
         "编程开发"
@@ -90,6 +91,26 @@
               "download_url": "packages/left-fnui-0.1.2-all.fpk",
               "sha256": "a7b20311fb1841ad896bab81e9a94688759a5f4ef9e6e65fffa06f06599d9486",
               "size": 62678
+            }
+          }
+        },
+        "0.1.3": {
+          "changelog": "补齐桌面入口，并提供 x86 与 arm 安装项，避免应用被跳过。",
+          "packages": {
+            "x86": {
+              "download_url": "packages/left-fnui-0.1.3-all.fpk",
+              "sha256": "b78b165e8d8243c3fe0f83a70cf811d5f595d78f04f8cccb3e489c08b8ec43d6",
+              "size": 62725
+            },
+            "arm": {
+              "download_url": "packages/left-fnui-0.1.3-all.fpk",
+              "sha256": "b78b165e8d8243c3fe0f83a70cf811d5f595d78f04f8cccb3e489c08b8ec43d6",
+              "size": 62725
+            },
+            "all": {
+              "download_url": "packages/left-fnui-0.1.3-all.fpk",
+              "sha256": "b78b165e8d8243c3fe0f83a70cf811d5f595d78f04f8cccb3e489c08b8ec43d6",
+              "size": 62725
             }
           }
         }

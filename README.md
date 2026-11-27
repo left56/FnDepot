@@ -1,6 +1,6 @@
 # left56
 
-这是已发布的 FnDepot 外部源 V2。索引为 [fnpack.json](fnpack.json)，包含 `netbird-fnos` 0.3.4 的 x86、arm 安装包和 Left FNUI 0.1.2 的通用包。另附 [Left FNUI 开发者组件库](developer/fnos-ui/README.md)。
+这是已发布的 FnDepot 外部源 V2。索引为 [fnpack.json](fnpack.json)，包含 `netbird-fnos` 0.3.4 的 x86、arm 安装包和 Left FNUI 0.1.3 的通用包。另附 [Left FNUI 开发者组件库](developer/fnos-ui/README.md)。
 
 ## 内容
 
@@ -10,7 +10,7 @@
 ## 使用应用源
 
 1. 在 FnDepot 客户端中添加源地址 `https://github.com/left56/FnDepot`。客户端版本需大于 0.0.7，且不支持 `file://`。
-2. 客户端读取仓库默认分支根目录的 `fnpack.json`。NetBird 0.3.4 和 Left FNUI 0.1.2 的安装包、图标、说明都使用相对地址，分别对应 [packages/](packages/) 与 [assets/](assets/)。
+2. 客户端读取仓库默认分支根目录的 `fnpack.json`。NetBird 0.3.4 和 Left FNUI 0.1.3 的安装包、图标、说明都使用相对地址，分别对应 [packages/](packages/) 与 [assets/](assets/)。
 3. 按设备架构选择 NetBird 的 x86 或 arm 包；示例包为通用包。文件大小和 SHA256 以索引为准。
 4. 示例包由 fnpack `--nosign` 生成，没有开发者签名，不用于官方应用商城；它只作为这个个人源中的演示包。
 
